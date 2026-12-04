@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rezaramdani9-cmyk.github.io/sitemap.xml
