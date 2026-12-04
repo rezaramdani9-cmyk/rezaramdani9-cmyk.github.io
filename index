@@ -22,6 +22,6 @@ a.btn{display:inline-block;background:var(--tl);color:#fff;text-decoration:none;
 <h1>Casa Rivera</h1>
 <p>Paguyuban Warga Casa Rivera BKT (Segara Makmur). Pusat informasi kegiatan, transparansi iuran, dan laporan warga.</p>
 <!-- GANTI GANTI_NAMA_REPO dengan nama repo portal (lihat alamat portal yang sekarang) -->
-<a class="btn" href="https://rezaramdani9-cmyk.github.io/GANTI_NAMA_REPO/">Buka Portal Warga</a>
+<a class="btn" href="https://rezaramdani9-cmyk.github.io/Portal-Warga-Casa-Rivera/">Buka Portal Warga</a>
 </main>
 </body></html>
